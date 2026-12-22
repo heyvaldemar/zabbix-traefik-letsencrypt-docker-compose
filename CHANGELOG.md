@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+_(no unreleased changes yet)_
+
+## [1.10.30] - 2026-12-22
+
 ### Changed
 
 - **`zabbix/zabbix-web-nginx-pgsql:7.0.32-ubuntu` moved to `zabbix/zabbix-web-nginx-pgsql:7.0.33-ubuntu`.** The freshness check reported the lag; the deploy job booted the stack on the new image before this landed.
@@ -449,7 +453,8 @@ v1.2.0.
 - Shellcheck findings in the restore script (`read -r`, removed an unused
   unquoted variable).
 
-[Unreleased]: https://github.com/heyvaldemar/zabbix-traefik-letsencrypt-docker-compose/compare/v1.10.29...HEAD
+[Unreleased]: https://github.com/heyvaldemar/zabbix-traefik-letsencrypt-docker-compose/compare/v1.10.30...HEAD
+[1.10.30]: https://github.com/heyvaldemar/zabbix-traefik-letsencrypt-docker-compose/compare/v1.10.29...v1.10.30
 [1.10.29]: https://github.com/heyvaldemar/zabbix-traefik-letsencrypt-docker-compose/compare/v1.10.28...v1.10.29
 [1.10.28]: https://github.com/heyvaldemar/zabbix-traefik-letsencrypt-docker-compose/compare/v1.10.27...v1.10.28
 [1.10.27]: https://github.com/heyvaldemar/zabbix-traefik-letsencrypt-docker-compose/compare/v1.10.26...v1.10.27
